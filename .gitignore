@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+.next/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Sanity Studio
+.sanity/
+
+# VS Code
+.vscode/
+
+# Static files
+static/
+
+# Others
+*.log
+
+# Ignore package-lock if using yarn
+package-lock.json
